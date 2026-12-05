@@ -1,16 +1,17 @@
-## Hi there 👋
+![Jeferson Brito · Brisoft — Suporte de TI e desenvolvimento web](https://raw.githubusercontent.com/Jeferson-Brito/Jeferson-Brito/main/capa.svg)
 
-<!--
-**Jeferson-Brito/Jeferson-Brito** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Minha experiência em atendimento inspira os projetos que desenvolvo. Gosto de pensar em perguntas que surgem durante um turno: quem está cuidando deste chamado? Como ficou a escala depois de uma troca de folga? Na Brisoft, transformo essas perguntas em ferramentas para a equipe.
 
-Here are some ideas to get you started:
+### Por dentro de dois projetos
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**[Brisoft Desk ↗](https://github.com/Jeferson-Brito/Brisoft_Desk)**  
+Uma mensagem chega pelo WhatsApp e vira um chamado. A equipe acompanha a conversa em tempo real e consegue ver quem está responsável pelo atendimento.  
+`Vue 3` · `Node.js` · `Socket.IO`
+
+**[HIGAME ↗](https://github.com/Jeferson-Brito/Brisoft_gamificacao)**  
+Como mostrar a evolução de uma equipe de suporte ao longo do mês? O HIGAME converte indicadores de atendimento em pontos e guarda o ranking de cada temporada.  
+`React` · `TypeScript` · `Supabase`
+
+---
+
+[Converse comigo no LinkedIn ↗](https://www.linkedin.com/in/jeferson-brito-489608252)
