@@ -8,8 +8,8 @@ Minha experiência em atendimento inspira os projetos que desenvolvo. Gosto de p
 Uma mensagem chega pelo WhatsApp e vira um chamado. A equipe acompanha a conversa em tempo real e consegue ver quem está responsável pelo atendimento.  
 `Vue 3` · `Node.js` · `Socket.IO`
 
-**[HIGAME ↗](https://github.com/Jeferson-Brito/Brisoft_gamificacao)**  
-Como mostrar a evolução de uma equipe de suporte ao longo do mês? O HIGAME converte indicadores de atendimento em pontos e guarda o ranking de cada temporada.  
+**[Brisoft Gamer ↗](https://github.com/Jeferson-Brito/Brisoft_gamificacao)**  
+Como mostrar a evolução de uma equipe de suporte ao longo do mês? O Brisoft Gamer converte indicadores de atendimento em pontos e guarda o ranking de cada temporada.  
 `React` · `TypeScript` · `Supabase`
 
 ---
